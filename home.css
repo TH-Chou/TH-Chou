@@ -93,6 +93,7 @@ body[data-page="home"] {
   font-variant-numeric: lining-nums tabular-nums;
   line-height: 1.38;
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
   text-rendering: optimizeLegibility;
 }
 
@@ -1503,8 +1504,8 @@ figure {
   }
 }
 
-/* Compact laptop height safeguard (e.g. 1280x720) */
-@media (max-height: 760px) {
+/* Compact laptop height safeguard (desktop only, e.g. 1280x720) */
+@media (min-width: 981px) and (max-height: 760px) {
   :root {
     --frame-gap: 5px;
     --pad-x: 10px;
@@ -1593,6 +1594,529 @@ figure {
 @media (max-width: 1120px) {
   .matrix {
     grid-template-columns: 232px minmax(0, 1fr) minmax(0, 0.85fr);
+  }
+}
+
+/* ==========================================================================
+   TABLET & MOBILE RESPONSIVE LAYOUT (<= 980px)
+   Desktop (> 980px) stays strictly fixed-viewport 100vw x 100dvh.
+   ========================================================================== */
+@media (max-width: 980px) {
+  :root {
+    --frame-gap: 8px;
+    --pad-x: 14px;
+    --pad-y: 12px;
+    --col1-rail: 64px;
+  }
+
+  html,
+  body[data-page="home"] {
+    width: 100%;
+    height: auto;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-size: 13px;
+  }
+
+  .poster-frame {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: calc(100dvh - 2 * var(--frame-gap));
+    overflow: hidden;
+  }
+
+  .matrix {
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .col {
+    min-width: 0;
+    max-width: 100%;
+    overflow: visible;
+  }
+
+  .col + .col {
+    border-left: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .block {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .block-head {
+    flex-wrap: wrap;
+    row-gap: 5px;
+    padding-bottom: 7px;
+    margin-bottom: 10px;
+  }
+
+  .sec-num {
+    font-size: 11.5px;
+  }
+
+  .sec-en {
+    font-size: 19px;
+  }
+
+  .sec-cn {
+    font-size: 11px;
+  }
+
+  .block-tag {
+    font-size: 10.5px;
+  }
+
+  /* Column 1 */
+  .identity-block {
+    padding-top: 14px;
+    padding-bottom: 14px;
+    gap: 14px;
+  }
+
+  .id-hero {
+    grid-template-columns: 98px minmax(0, 1fr);
+    gap: 14px;
+    align-items: center;
+  }
+
+  .id-meta {
+    justify-content: center;
+    gap: 12px;
+    padding: 0;
+  }
+
+  .hero-name-en {
+    font-size: 27px;
+    line-height: 0.94;
+    margin-bottom: 0.28em;
+  }
+
+  .id-cn-bar {
+    padding-top: 9px;
+    gap: 7px;
+  }
+
+  .hero-name-cn {
+    font-size: 17px;
+  }
+
+  .id-mail {
+    font-size: 11px;
+  }
+
+  .stat-cell {
+    padding: 9px 4px;
+    gap: 6px;
+  }
+
+  .stat-v {
+    font-size: 15.5px;
+  }
+
+  .stat-k {
+    font-size: 9.5px;
+  }
+
+  .edu-item {
+    padding: 9px 0;
+    gap: 10px;
+  }
+
+  .edu-term {
+    font-size: 10.5px;
+    gap: 5px;
+  }
+
+  .edu-school {
+    font-size: 13px;
+  }
+
+  .edu-detail {
+    font-size: 11px;
+    line-height: 1.4;
+    margin-bottom: 0.45em;
+  }
+
+  .focus-cell {
+    padding: 10px 6px;
+    gap: 6px;
+  }
+
+  .focus-cell .fc-en {
+    font-size: 11px;
+  }
+
+  .focus-cell .fc-cn {
+    font-size: 10.5px;
+  }
+
+  .honor-list {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .honor-row {
+    padding: 9px 0;
+    gap: 10px;
+  }
+
+  .honor-yr {
+    font-size: 11px;
+  }
+
+  .honor-txt {
+    font-size: 12px;
+    gap: 5px;
+    line-height: 1.25;
+  }
+
+  /* Column 2: Research */
+  .entry-stack {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .entry-row {
+    grid-template-columns: 26px minmax(0, 1fr);
+    gap: 10px;
+    padding: 14px 10px;
+    overflow: visible;
+  }
+
+  .idx-code {
+    font-size: 12px;
+  }
+
+  .entry-body {
+    gap: 9px;
+  }
+
+  .entry-top {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .entry-venue {
+    font-size: 22px;
+  }
+
+  .entry-badge {
+    font-size: 9.5px;
+    padding: 3.5px 7px;
+    max-width: 100%;
+  }
+
+  .entry-date {
+    font-size: 10.5px;
+  }
+
+  .entry-topic {
+    font-size: 12.5px;
+    line-height: 1.38;
+    margin-bottom: 0.35em;
+  }
+
+  .entry-topic-en {
+    display: inline-block;
+    margin-left: 0;
+    margin-top: 2px;
+  }
+
+  .entry-desc {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    overflow-wrap: break-word;
+    font-size: 11.5px;
+    line-height: 1.56;
+    margin-bottom: 1.15em;
+  }
+
+  .entry-foot {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+
+  .entry-role {
+    font-size: 10px;
+    white-space: normal;
+    overflow-wrap: break-word;
+    line-height: 1.35;
+    margin-bottom: 0.25em;
+  }
+
+  .entry-ext,
+  .entry-meta-tag {
+    font-size: 10.5px;
+  }
+
+  /* Column 3: Engineering, Dossier, Coursework */
+  .eng-row {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 6px 10px;
+    padding: 11px 8px;
+  }
+
+  .eng-idx {
+    font-size: 10.5px;
+    align-self: start;
+    padding-top: 4px;
+  }
+
+  .eng-title {
+    font-size: 17px;
+    overflow-wrap: anywhere;
+  }
+
+  .eng-cn {
+    font-size: 10.5px;
+  }
+
+  .eng-summary {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-bottom: 0.65em;
+  }
+
+  .eng-meta {
+    grid-column: 2;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 10.5px;
+    padding-top: 2px;
+  }
+
+  .dossier-block,
+  .dossier-card {
+    overflow: visible;
+    gap: 12px;
+  }
+
+  .dossier-kicker {
+    font-size: 10.5px;
+    line-height: 1.35;
+  }
+
+  .dossier-title {
+    font-size: 24px;
+  }
+
+  .dossier-sub {
+    font-size: 11.5px;
+    line-height: 1.4;
+    margin-bottom: 0.3em;
+  }
+
+  .df-cell {
+    padding: 8px 4px;
+    gap: 5px;
+  }
+
+  .df-k {
+    font-size: 9px;
+  }
+
+  .df-v {
+    font-size: 11.5px;
+  }
+
+  .dossier-text {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    font-size: 11.5px;
+    line-height: 1.58;
+    margin-bottom: 1.4em;
+  }
+
+  .dossier-text-en-wrap {
+    overflow: visible;
+    padding-top: 10px;
+  }
+
+  .dossier-text-en {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+    font-size: 12.5px;
+    line-height: 1.48;
+    margin-bottom: 1.15em;
+  }
+
+  .dossier-foot {
+    padding-top: 8px;
+    gap: 8px;
+  }
+
+  .chip {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+
+  .dossier-btn {
+    font-size: 10.5px;
+    padding: 5px 10px;
+  }
+
+  .ledger-row {
+    font-size: 11px;
+    padding: 5px 0;
+  }
+
+  .ledger-g {
+    font-size: 12px;
+  }
+
+  .stack-strip {
+    font-size: 11px;
+    line-height: 1.52;
+    overflow-wrap: break-word;
+    margin-top: 10px;
+    margin-bottom: 0.65em;
+  }
+}
+
+/* Mobile two-tier navigation bar (<= 680px) */
+@media (max-width: 680px) {
+  .masthead {
+    flex-direction: column;
+    align-items: stretch;
+    height: auto;
+    padding: 8px 11px;
+    gap: 7px;
+    overflow: visible;
+    min-width: 0;
+  }
+
+  .masthead-nav {
+    width: 100%;
+    min-width: 0;
+    justify-content: space-between;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .masthead-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .masthead-actions {
+    width: 100%;
+    min-width: 0;
+    padding-top: 7px;
+    border-top: 1px solid var(--rule-soft);
+    gap: 8px;
+  }
+
+  .masthead-actions .nav-action {
+    margin-left: auto;
+  }
+
+  .nav-item {
+    font-size: 12.5px;
+    height: 26px;
+    padding: 0 3px;
+  }
+
+  .nav-item.is-active {
+    padding: 0 9px;
+  }
+
+  .nav-action {
+    height: 26px;
+    padding: 0 10px;
+    font-size: 11px;
+  }
+
+  .theme-toggle {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* Small phone safeguard (<= 420px) */
+@media (max-width: 420px) {
+  :root {
+    --frame-gap: 6px;
+    --pad-x: 11px;
+    --pad-y: 11px;
+    --col1-rail: 56px;
+  }
+
+  .sec-en {
+    font-size: 16.5px;
+  }
+
+  .block-tag {
+    font-size: 9.8px;
+  }
+
+  .id-hero {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 11px;
+  }
+
+  .hero-name-en {
+    font-size: 24px;
+    margin-bottom: 0.3em;
+  }
+
+  .hero-name-cn {
+    font-size: 16px;
+  }
+
+  .id-mail {
+    font-size: 10.5px;
+  }
+
+  .stat-v {
+    font-size: 14px;
+  }
+
+  .stat-k {
+    font-size: 8.8px;
+  }
+
+  .focus-cell .fc-en {
+    font-size: 10px;
+  }
+
+  .focus-cell .fc-cn {
+    font-size: 9.5px;
+  }
+
+  .entry-venue {
+    font-size: 20px;
+  }
+
+  .df-v {
+    font-size: 10.2px;
+  }
+
+  .ledger-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ledger-row:nth-last-child(-n+2) {
+    border-bottom: 1px solid var(--rule-faint);
+  }
+
+  .ledger-row:last-child {
+    border-bottom: 0;
   }
 }
 
