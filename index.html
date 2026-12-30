@@ -7,586 +7,434 @@
       name="description"
       content="周天昊的个人主页：天津大学软件工程本科生（拟入读南京大学），关注分布式系统、区块链、Agent 系统与 AI 基础设施质量保障。"
     />
-    <title>周天昊 · Home</title>
+    <title>周天昊 · TIANHAO ZHOU</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Google+Sans+Code:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Google+Sans+Code:wght@400;500&family=Google+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="home.css" />
   </head>
   <body data-page="home">
-    <header class="site-header" id="top">
-      <a class="brand" href="index.html" aria-label="Home"><span class="brand-text"><span class="brand-th">TH</span><span class="brand-slash">/</span></span></a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a class="is-active nav-link" href="index.html" aria-current="page" data-short="resume" data-route="resume">resume</a>
-        <a class="nav-link" href="projects.html" data-short="Projects" data-route="Projects">Projects</a>
-        <a class="nav-link" href="writing.html" data-short="blog" data-route="blog">Blog</a>
-        <a class="nav-link" href="travel.html" data-short="travel" data-route="travel">Travel</a>
-        <a class="nav-link" href="timeline.html" data-short="timeline" data-route="timeline">Timeline</a>
-      </nav>
-    </header>
-
-    <main class="page-shell">
-      <aside class="profile-panel" aria-label="Profile summary">
-        <figure class="portrait">
-          <img src="assets/profile.jpg" alt="周天昊 portrait" />
-        </figure>
-        <div class="profile-block">
-          <p class="label">Email</p>
-          <a href="mailto:zhoutianhao@tju.edu.cn">zhoutianhao@tju.edu.cn</a>
+    <div class="poster-frame" role="document">
+      <!-- ==================== TOP MASTHEAD RAIL ==================== -->
+      <header class="masthead">
+        <div class="masthead-brand">
+          <a class="brand-stamp" href="index.html" aria-label="Home"><span>TH/</span></a>
+          <div class="brand-meta">
+            <span class="serif-tall-sm">TIANHAO ZHOU</span>
+            <span class="mono">CV INDEX · ED.2026</span>
+          </div>
         </div>
-        <div class="profile-block">
-          <p class="label">GitHub</p>
-          <a href="https://github.com/TH-Chou">@TH-Chou</a>
+
+        <div class="masthead-coords" aria-hidden="true">
+          <span>39.11°N TIANJIN</span>
+          <span class="coord-sep"></span>
+          <span>32.06°N NANJING</span>
+          <span class="coord-sep"></span>
+          <span class="live-clock" id="live-clock">--:--:-- CST</span>
         </div>
-        <div class="profile-block">
-          <p class="label">Gitee</p>
-          <a href="https://gitee.com/xenogene">@xenogene</a>
-        </div>
-      </aside>
 
-      <section class="content page-enter cv-content">
-        <section class="cv-hero">
-          <div>
-            <h1>周天昊</h1>
-            <p>Tianjin University · Software Engineering → Nanjing University · Distributed Systems, Blockchain, Agent Systems &amp; AI Infrastructure QA</p>
-          </div>
-          <div class="hero-actions" aria-label="Contact and resume downloads">
-            <a class="button" href="mailto:zhoutianhao@tju.edu.cn" aria-label="Contact by email">Email</a>
-            <a class="button" href="assets/resume.pdf" download>PDF</a>
-          </div>
-        </section>
+        <nav class="masthead-nav" aria-label="Primary navigation">
+          <a class="nav-item is-active" href="index.html" aria-current="page">Resume</a>
+          <a class="nav-item" href="projects.html">Projects</a>
+          <a class="nav-item" href="writing.html">Blog</a>
+          <a class="nav-item" href="travel.html">Travel</a>
+          <a class="nav-item" href="timeline.html">Timeline</a>
+          <span class="nav-divider" aria-hidden="true"></span>
+          <a class="nav-action" href="mailto:zhoutianhao@tju.edu.cn">Email</a>
+          <a class="nav-action" href="assets/resume.pdf" download>PDF ↓</a>
+        </nav>
+      </header>
 
-        <section class="cv-section">
-          <h2>Profile <span class="cn-label">个人概述</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">Now</p>
-              <div>
-                <h3>Research-oriented software engineering undergraduate</h3>
-                <p>
-                  Focused on Distributed Systems, Blockchain, Agent Systems, and AI Infrastructure
-                  Quality Assurance, combining a solid mathematical foundation with full-stack
-                  research and engineering practice.
-                </p>
-                <p class="cn-line">
-                  研究兴趣：分布式系统，区块链，Agent 系统，AI 基础设施质量保障；数理基础扎实，科研与工程实践并重。
-                </p>
+      <!-- ==================== MAIN 3-COLUMN SWISS MATRIX ==================== -->
+      <main class="matrix">
+        <!-- COLUMN 1: IDENTITY, COLOR PORTRAIT, EDUCATION, FOCUS, HONORS, CONTACT -->
+        <aside class="col" aria-label="Profile identity and credentials">
+          <section class="block identity-block reveal" style="--d: 90ms">
+            <div class="hero-lockup">
+              <h1 class="hero-name-en">Tianhao<br />Zhou</h1>
+              <div class="hero-name-cn-wrap">
+                <p class="hero-name-cn">周天昊</p>
+                <p class="hero-role-sub">TJU → NJU · SE</p>
               </div>
-            </article>
-          </div>
-        </section>
+            </div>
 
-        <section class="cv-section">
-          <h2>Education <span class="cn-label">教育背景</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">2027.09 · 2030.06</p>
-              <div>
-                <h3>Nanjing University</h3>
-                <p>Incoming Graduate Student · Nanjing</p>
-                <p class="cn-line">南京大学（2027.09–2030.06，南京）。</p>
+            <div class="portrait-metrics">
+              <figure class="portrait-frame">
+                <img src="assets/profile.jpg" alt="周天昊 portrait" />
+              </figure>
+              <div class="metric-ledger" aria-label="Academic metrics">
+                <div class="metric-row"><span class="metric-k">GPA</span><span class="metric-v">3.82 / 4.00</span></div>
+                <div class="metric-row"><span class="metric-k">AVG</span><span class="metric-v">90.0</span></div>
+                <div class="metric-row"><span class="metric-k">RANK</span><span class="metric-v">17 / 126</span></div>
+                <div class="metric-row"><span class="metric-k">TOP</span><span class="metric-v">13.49%</span></div>
+                <div class="metric-row"><span class="metric-k">CET-6/4</span><span class="metric-v">595 / 623</span></div>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2022.08 · 2027.06</p>
-              <div>
-                <h3>B.Eng. in Software Engineering</h3>
-                <p>Tianjin University · College of Intelligence and Computing / School of Software</p>
-                <p>
-                  GPA 3.82/4.00 · Average score 90 · Rank 17/126 (top 13.49%) · Credits earned
-                  173.5 / required 162.5.
-                </p>
-                <p class="cn-line">
-                  天津大学智能与计算学部 / 软件工程学院，平均分 90，GPA 3.82/4.00，专业排名
-                  17/126（前 13.49%），已获学分 173.5。
-                </p>
-              </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">Transfer</p>
-              <div>
-                <h3>Major transfer to Software Engineering</h3>
-                <p>
-                  Transferred from architecture-related study to computer science in the third
-                  semester and completed required make-up coursework.
-                </p>
-                <p class="cn-line">第 3 学期从建筑相关专业转入计算机方向，已完成课程补修。</p>
-              </div>
-            </article>
-          </div>
-        </section>
+            </div>
+          </section>
 
-        <section class="cv-section">
-          <h2>Research <span class="cn-label">科研经历</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">2025.04 · 2026.12</p>
-              <div>
-                <h3>
-                  <a class="inline-link" href="https://dblp.org/db/conf/infocom">IEEE INFOCOM 2027</a>
-                  (CCF-A, 1st Author, Accepted) · Uncertified DAG-BFT Branch-Attack Defense · TJU TankLab
-                </h3>
-                <p>
-                  Distributed systems and blockchain consensus security: defending partially
-                  synchronous uncertified DAG-BFT protocols (such as Mysticeti) against same-round
-                  Byzantine branch attacks.
-                </p>
-                <p>
-                  Added a signed eligibility layer between storage and consensus: a Latest Support
-                  Anchor (LSA) retains at most one direct consensus path per source-round and exposes
-                  conflicts within two post-GST rounds via ordinary proposals while quarantining the
-                  source; an Eligibility Recovery Authorization (ERA) closes the conflict in two
-                  rounds through 2f+1 signed views with zero extra normal-path messages.
-                </p>
-                <p>
-                  As first author, led attack modeling, protocol design, safety and liveness proofs,
-                  a Rust prototype extending Mysticeti (Tokio / Ed25519 / BLAKE2b / WAL), GCP
-                  10/20-node multi-protocol evaluation, and manuscript writing.
-                </p>
-                <p class="cn-line">
-                  论文范畴：分布式系统与区块链共识安全；属于部分同步非认证 DAG-BFT 协议的抗拜占庭分叉攻击研究。
-                </p>
-                <p class="cn-line">
-                  在存储与共识间增设签名资格层：以 LSA 在每源轮次仅保留单条直接资格路径，借普通提案在 GST 后 2 轮内暴露冲突并隔离恶意源；以 ERA 借 2f+1 签名视图 2 轮闭合恢复且无额外正常路径消息。作为第一作者主导攻击建模、协议设计与证明、Rust 原型实现（WAL）、GCP 10/20 节点对比评测与论文撰写。
-                </p>
+          <section class="block edu-block reveal" style="--d: 160ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">01</span>
+                <h2 class="sec-en">Education</h2>
+                <span class="sec-cn">教育</span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2025.04 · 2026.12</p>
-              <div>
-                <h3>
-                  <a class="inline-link" href="https://dblp.org/db/conf/nsdi">USENIX NSDI 2027</a>
-                  (CCF-A, 2nd Author, Accepted) · High-Throughput Short-Round Asynchronous DAG-BFT · TJU TankLab
-                </h3>
-                <p>
-                  Distributed systems and asynchronous blockchain consensus: reducing certified
-                  DAG-BFT communication and confirmation latency in high-RTT wide-area networks.
-                </p>
-                <p>
-                  Co-designed a short-round asynchronous DAG-BFT protocol that embeds a block's
-                  quorum certificate (QC) into the next block from the same proposer, eliminating
-                  standalone certificate dissemination and shortening the normal certified round from
-                  three message delays to two. Latest-known references validate embedded QC causal
-                  history, while four-round waves, a common coin, and a two-link same-proposer QC
-                  chain drive asynchronous total ordering.
-                </p>
-                <p>
-                  As second author, contributed mechanism derivation, a Narwhal-derived Rust
-                  prototype with same-stack Tusk/Wahoo reproduction, and led five-region GCP WAN
-                  (10/20-node), controlled RTT sweep, and crash-fault evaluations plus writing.
-                </p>
-                <p class="cn-line">
-                  论文范畴：分布式系统与异步区块链共识；属于高延迟广域网场景下的认证 DAG-BFT 通信与确认延迟优化研究。
-                </p>
-                <p class="cn-line">
-                  参与设计短轮次异步 DAG-BFT 协议：将当前块 QC 嵌入同 proposer 下一轮区块（3→2 消息延迟），以 latest-known references 校验因果历史，结合四轮 wave、common coin 与同源双链 QC 锚点完成异步全序提交。作为第二作者参与机制推导、Rust 实现与同栈复现，主导 GCP 五区域 WAN、受控 RTT 与崩溃容错评测及实验章节撰写。
-                </p>
+              <span class="block-tag">173.5 CR</span>
+            </div>
+            <div class="edu-list">
+              <div class="edu-item">
+                <span class="edu-school">Nanjing University · 南京大学</span>
+                <span class="edu-date">2027.09–30.06</span>
+                <span class="edu-detail">Incoming Graduate Student · 南京</span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2026.10 · Present</p>
-              <div>
-                <h3>
-                  <a class="inline-link" href="https://dblp.org/db/conf/ccs">ACM CCS 2027</a>
-                  (CCF-A, 1st Author, Under Review) · Auditable Delivery-Private Evidence Exchange for LLM Agents · TJU TankLab
-                </h3>
-                <p>
-                  LLM multi-agent security and privacy: mitigating context anchoring, amplified
-                  poisoning, and authorship side channels leaked by deduplicated delivery logs.
-                </p>
-                <p>
-                  Designed a lightweight auditable evidence-exchange protocol: agents commit evidence
-                  IDs before seeing peer output; the release service publishes one deduplicated,
-                  anonymized verbatim copy ordered by content; the relay omits an item only when all
-                  auditors can verify retention from public state, and receivers sign itemized
-                  Ed25519 receipts before private local deduplication. Characterized minimum
-                  private-dispatch bounds across multiple auditors.
-                </p>
-                <p>
-                  As first author, led side-channel discovery, multi-auditor privacy bounds and
-                  packet-loss indistinguishability proofs, the Python runtime and reproducible audit
-                  package, multi-scenario log replays, three-model × four-benchmark evaluations, and
-                  manuscript writing.
-                </p>
-                <p class="cn-line">
-                  论文范畴：LLM 多智能体系统安全与隐私保护；属于多主体协作中的上下文防锚定、防投毒与投递日志抗归属泄漏研究。
-                </p>
-                <p class="cn-line">
-                  设计轻量可审计证据交换协议：先独立提交证据编号、发布端去重匿名按内容序下发单份原文，中继仅在全体审计员可公开验证接收方持有时省略发送，端侧先签逐项 Ed25519 回执再私密去重。作为第一作者主导侧信道发现、理论证明、Python 运行时与可复现审计包开发、日志回放与三模型四基准评测及论文撰写。
-                </p>
+              <div class="edu-item">
+                <span class="edu-school">Tianjin University · 天津大学</span>
+                <span class="edu-date">2022.08–27.06</span>
+                <span class="edu-detail">B.Eng. Software Eng. · 第 3 学期建筑转入，已完成补修</span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">Before transfer</p>
-              <div>
-                <h3>Social Science Digitalization · Wang Miao Team (3rd Author, Accepted)</h3>
-                <p>
-                  Applied GIS, data cleaning, and quantitative analysis methods to study the social
-                  impact of the Double Reduction policy.
-                </p>
-                <p class="cn-line">在天津大学建筑学院风景园林系王苗团队参与社会科学数字化研究（第三作者已录用）。</p>
-                <p class="publication-note highlight-note">
-                  成果论文：Research on the Activate Potential of Open Spaces Around Primary and
-                  Secondary Schools Under the Background of the “Double Reduction” Policy.
-                </p>
-                <p class="publication-note highlight-note">
-                  王苗，李嘉仪，周天昊，许涛* / WANG Miao, LI Jiayi, ZHOU Tianhao, XU Tao*
-                </p>
-              </div>
-            </article>
-          </div>
-        </section>
+            </div>
+          </section>
 
-        <section class="cv-section">
-          <h2>Publications <span class="cn-label">论文情况</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">Summary</p>
-              <div>
-                <h3>Accepted &amp; Under-Review Papers</h3>
-                <p class="highlight-note">
-                  <a class="inline-link" href="https://dblp.org/db/conf/infocom">IEEE INFOCOM 2027</a>
-                  (CCF-A, 1st Author, Accepted) ·
-                  <a class="inline-link" href="https://dblp.org/db/conf/nsdi">USENIX NSDI 2027</a>
-                  (CCF-A, 2nd Author, Accepted) ·
-                  <a class="inline-link" href="https://dblp.org/db/conf/ccs">ACM CCS 2027</a>
-                  (CCF-A, 1st Author, Under Review) · Social Science Digitalization (3rd Author, Accepted).
-                </p>
-                <p class="cn-line highlight-note">
-                  <a class="inline-link" href="https://dblp.org/db/conf/infocom">IEEE INFOCOM 2027</a>（CCF-A，一作已录用）·
-                  <a class="inline-link" href="https://dblp.org/db/conf/nsdi">USENIX NSDI 2027</a>（CCF-A，二作已录用）·
-                  <a class="inline-link" href="https://dblp.org/db/conf/ccs">ACM CCS 2027</a>（CCF-A，一作在投）·
-                  社会科学数字化研究论文（第三作者已录用）。
-                </p>
+          <section class="block focus-block reveal" style="--d: 220ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">02</span>
+                <h2 class="sec-en">Focus</h2>
+                <span class="sec-cn">方向</span>
               </div>
-            </article>
-          </div>
-        </section>
+            </div>
+            <div class="focus-tags">
+              <span class="chip chip-solid">Distributed Systems</span>
+              <span class="chip">Blockchain</span>
+              <span class="chip">Agent Systems</span>
+              <span class="chip chip-soft">AI Infra QA</span>
+            </div>
+            <p class="focus-cn">分布式系统，区块链，Agent 系统，AI 基础设施质量保障。数理基础扎实，科研与工程实践并重。</p>
+          </section>
 
-        <section class="cv-section">
-          <h2>Projects <span class="cn-label">项目经历</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">2026.09 · 2026.11</p>
-              <div>
-                <h3>AI Agent Observability &amp; Cost Analytics (devin-usage-monitor)</h3>
-                <p>
-                  Built a local-only, zero-server observability and cost-analysis suite for AI coding
-                  agents: read-only SQLite (WAL) access with incremental row_id watermark polling
-                  (~0.3 s full aggregation) and request deduplication; native macOS menu-bar/window
-                  app (WKWebView / DMG) plus VS Code &amp; Cursor VSIX extension (stdio JSON with
-                  worker recovery); ~140-model tiered pricing, TTFT/P50/P90 latency, cache hit-rate
-                  analytics, budget alerts, and 7 languages.
-                </p>
-                <p class="cn-line">
-                  面向本地 AI Agent 的零服务端观测与成本分析工具：只读挂载 SQLite（WAL）与 row_id 水位增量轮询，交付 macOS 原生应用与跨平台 VS Code/Cursor 扩展（stdio JSON 与 worker 故障恢复），支持约 140 模型计价、延迟与缓存分析及 7 语种界面。
-                </p>
-                <p class="publication-note">
-                  Code:
-                  <a class="inline-link" href="https://github.com/TH-Chou/devin-usage-monitor">devin-usage-monitor</a>
-                </p>
+          <section class="block honors-block reveal" style="--d: 280ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">03</span>
+                <h2 class="sec-en">Honors</h2>
+                <span class="sec-cn">荣誉</span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2026.12</p>
-              <div>
-                <h3>NYC Taxi Spatiotemporal Flow Atlas (city-flow-atlas)</h3>
-                <p>
-                  Engineered a PyArrow/Pandas pipeline turning 6.95M raw NYC TLC Parquet rows into
-                  6.57M valid trips across 61 days / 1,464 hours. Built an interactive TypeScript,
-                  D3.js, and Vite atlas backed by a Web Worker for off-main-thread indexing and lazy
-                  loading, featuring bundled flow maps, linked OD matrix, live brushing, holiday
-                  comparisons, and automated production Worker verification deployed on GitHub Pages.
-                </p>
-                <p class="cn-line">
-                  基于 695 万条 NYC TLC Parquet 构建清洗流水线（657 万趟有效行程）；以 TypeScript / D3.js / Web Worker 实现离主线程索引、流向图与 OD 矩阵联动及节假日对照，并含生产级 Worker 自动校验与在线演示。
-                </p>
-                <p class="publication-note">
-                  Code:
-                  <a class="inline-link" href="https://github.com/TH-Chou/city-flow-atlas">city-flow-atlas</a>
-                  ·
-                  <a class="inline-link" href="https://th-chou.github.io/city-flow-atlas/">Live Demo</a>
-                </p>
+              <span class="block-tag">DESC</span>
+            </div>
+            <div class="honor-list">
+              <div class="honor-row">
+                <span class="honor-yr">2026</span>
+                <span class="honor-txt"><strong>天津大学三好学生三等奖学金</strong></span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2025 · 2026</p>
-              <div>
-                <h3>Complex Microservice System &amp; Online Judging System</h3>
-                <p>
-                  Built and maintained Tianjin University software engineering practice projects,
-                  covering microservices, requirements analysis, module implementation, interface
-                  integration, testing, and collaborative repository workflows.
-                </p>
-                <p class="cn-line">
-                  天津大学软件工程实践项目，完成复杂微服务系统与在线评测系统，参与需求分析、模块实现、接口联调、测试与仓库维护。
-                </p>
-                <p class="publication-note">
-                  Code:
-                  <a class="inline-link" href="https://gitee.com/xenogene/code_online_judging_system">code_online_judging_system</a>
-                </p>
+              <div class="honor-row">
+                <span class="honor-yr">2025</span>
+                <span class="honor-txt"><strong>本科生国家奖学金</strong> <span>National Scholarship</span></span>
               </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2023.10 · 2024.07</p>
-              <div>
-                <h3>Digital Plant Cultivation and Modular Planting Technology</h3>
-                <p>
-                  Provincial innovation project; mid-term review rated excellent (top 20%) and
-                  completed successfully.
-                </p>
-                <p class="cn-line">
-                  数字化植物培养与模块化种植栽培技术：省级大创项目，中期审查优秀（Top 20%），已结题。
-                </p>
+              <div class="honor-row">
+                <span class="honor-yr">23–24</span>
+                <span class="honor-txt"><strong>省级大创项目优秀结题</strong> <span>Top 20%</span></span>
               </div>
-            </article>
-          </div>
-        </section>
+              <div class="honor-row">
+                <span class="honor-yr">2023</span>
+                <span class="honor-txt"><strong>三好学生二等奖学金</strong> <span>(3/129) · 优秀共青团员</span></span>
+              </div>
+              <div class="honor-row">
+                <span class="honor-yr">SPORT</span>
+                <span class="honor-txt"><strong>国家二级运动员</strong> <span>马拉松 &amp; 半程马拉松</span></span>
+              </div>
+            </div>
+            <div class="col-note">
+              <strong>TRAJECTORY /</strong> 2022 建筑入学 → 2023 转入软件工程 → 2025 TankLab RA &amp; 国奖 → 2026 两篇 CCF-A 录用 + CCS 在投 → 2027 拟入读南京大学。
+            </div>
+          </section>
 
-        <section class="cv-section">
-          <h2>Honors <span class="cn-label">荣誉奖项</span></h2>
-          <div class="cv-list stagger-list">
-            <article class="cv-item">
-              <p class="cv-time">2026</p>
-              <div>
-                <h3>Tianjin University Third-Prize Merit Student Scholarship</h3>
-                <p class="cn-line">天津大学三好学生三等奖学金。</p>
-              </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2025</p>
-              <div>
-                <h3>National Scholarship</h3>
-                <p>Undergraduate national scholarship.</p>
-                <p class="cn-line">本科生国家奖学金。</p>
-              </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">2023</p>
-              <div>
-                <h3>Tianjin University Second-Prize Merit Student Scholarship</h3>
-                <p>
-                  Ranked 3/129 in scholarship evaluation; also awarded Outstanding League Member.
-                </p>
-                <p class="cn-line">天津大学三好学生二等奖学金（3/129），优秀共青团员。</p>
-              </div>
-            </article>
-            <article class="cv-item">
-              <p class="cv-time">Sports</p>
-              <div>
-                <h3>Marathon and half-marathon awards</h3>
-                <p>National second-level athlete in marathon and half-marathon events.</p>
-                <p class="cn-line">马拉松、半程马拉松相关奖项；马拉松&amp;半程马拉松国家二级运动员。</p>
-              </div>
-            </article>
-          </div>
-        </section>
+          <section class="block contact-block reveal" style="--d: 340ms">
+            <div class="contact-grid">
+              <a class="contact-link" href="mailto:zhoutianhao@tju.edu.cn">
+                <span class="ck">Email</span>
+                <span class="cv">tju.edu.cn</span>
+              </a>
+              <a class="contact-link" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer">
+                <span class="ck">GitHub</span>
+                <span class="cv">@TH-Chou</span>
+              </a>
+              <a class="contact-link" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer">
+                <span class="ck">Gitee</span>
+                <span class="cv">@xenogene</span>
+              </a>
+            </div>
+          </section>
+        </aside>
 
-        <section class="cv-section">
-          <h2>Skills <span class="cn-label">语言与技能</span></h2>
-          <div class="skill-grid">
-            <span>Distributed Systems</span>
-            <span>Blockchain</span>
-            <span>BFT Consensus</span>
-            <span>Agent Systems</span>
-            <span>AI Infrastructure QA</span>
-            <span>Rust</span>
-            <span>Python</span>
-            <span>TypeScript</span>
-            <span>Go</span>
-            <span>C++</span>
-            <span>SQLite (WAL)</span>
-            <span>Web Worker</span>
-            <span>D3.js</span>
-            <span>Linux</span>
-            <span>Git</span>
-            <span>LaTeX</span>
-            <span>Tokio</span>
-            <span>GCP WAN</span>
-            <span>Formal Methods 92</span>
-            <span>Computer Systems Practice 99</span>
-            <span>Design Patterns 99</span>
-            <span>NLP 98</span>
-            <span>Algorithms 96</span>
-            <span>Data Structures 94.8</span>
-            <span>Probability 95</span>
-            <span>Discrete Math 91</span>
-            <span>CET-6 595</span>
-            <span>CET-4 623</span>
-            <span>English Reading &amp; Writing</span>
-            <span>AI-assisted Coding</span>
-            <span>Collaboration</span>
-          </div>
-        </section>
+        <!-- COLUMN 2: RESEARCH & PUBLICATIONS MATRIX -->
+        <section class="col" aria-label="Research and publications">
+          <div class="block research-block reveal" style="--d: 140ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">04</span>
+                <h2 class="sec-en">Research &amp; Publications</h2>
+                <span class="sec-cn">科研与论文</span>
+              </div>
+              <span class="block-tag">TJU TANKLAB RA</span>
+            </div>
 
-        <section class="cv-section appendix-section">
-          <h2>Appendix <span class="cn-label">附录 · 核心课程成绩</span></h2>
-          <div>
-            <p>
-              GPA 3.82/4.00 · Average score 90 · Rank 17/126 (top 13.49%). Detailed grades for
-              core computer science coursework are listed below.
-            </p>
-            <p class="cn-line">
-              GPA 3.82/4，平均分 90，专业排名 17/126（前 13.49%）。计算机核心专业课成绩如下。
-            </p>
-            <div class="grade-table" aria-label="Core computer science course grades">
-              <div class="grade-row grade-head">
-                <span>Course</span>
-                <span>课程</span>
-                <span>Credits</span>
-                <span>Grade</span>
-              </div>
-              <div class="grade-row">
-                <span>Probability and Statistics</span>
-                <span>概率论与数理统计</span>
-                <span>3.5</span>
-                <span>95</span>
-              </div>
-              <div class="grade-row">
-                <span>University Physics I</span>
-                <span>大学物理2A</span>
-                <span>4.0</span>
-                <span>95</span>
-              </div>
-              <div class="grade-row">
-                <span>University Physics II</span>
-                <span>大学物理2B</span>
-                <span>3.0</span>
-                <span>97</span>
-              </div>
-              <div class="grade-row">
-                <span>Data Structures</span>
-                <span>数据结构</span>
-                <span>3.0</span>
-                <span>94.8</span>
-              </div>
-              <div class="grade-row">
-                <span>Object-Oriented Programming</span>
-                <span>面向对象程序设计</span>
-                <span>2.0</span>
-                <span>96</span>
-              </div>
-              <div class="grade-row">
-                <span>Algorithm Design and Analysis</span>
-                <span>算法设计与分析</span>
-                <span>3.0</span>
-                <span>96</span>
-              </div>
-              <div class="grade-row">
-                <span>Operating Systems</span>
-                <span>操作系统原理</span>
-                <span>2.0</span>
-                <span>92</span>
-              </div>
-              <div class="grade-row">
-                <span>Database Systems</span>
-                <span>数据库系统</span>
-                <span>2.0</span>
-                <span>90</span>
-              </div>
-              <div class="grade-row">
-                <span>Computer Systems Foundation I</span>
-                <span>计算机系统基础1</span>
-                <span>3.0</span>
-                <span>93</span>
-              </div>
-              <div class="grade-row">
-                <span>Computer Systems Foundation II</span>
-                <span>计算机系统基础2</span>
-                <span>3.0</span>
-                <span>94</span>
-              </div>
-              <div class="grade-row">
-                <span>Computer Systems Practice</span>
-                <span>计算机系统综合实践</span>
-                <span>3.0</span>
-                <span>99</span>
-              </div>
-              <div class="grade-row">
-                <span>Programming Principles</span>
-                <span>程序设计原理</span>
-                <span>3.0</span>
-                <span>89</span>
-              </div>
-              <div class="grade-row">
-                <span>Formal Methods</span>
-                <span>形式化方法（双语）</span>
-                <span>2.0</span>
-                <span>92</span>
-              </div>
-              <div class="grade-row">
-                <span>Discrete Mathematics</span>
-                <span>离散数学</span>
-                <span>3.0</span>
-                <span>91</span>
-              </div>
-              <div class="grade-row">
-                <span>Software Engineering I</span>
-                <span>软件工程1（双语）</span>
-                <span>2.0</span>
-                <span>83</span>
-              </div>
-              <div class="grade-row">
-                <span>Software Engineering II</span>
-                <span>软件工程2（双语）</span>
-                <span>2.0</span>
-                <span>91</span>
-              </div>
-              <div class="grade-row">
-                <span>Intermediate Software Engineering Practice</span>
-                <span>软件工程中级实践</span>
-                <span>1.5</span>
-                <span>93</span>
-              </div>
-              <div class="grade-row">
-                <span>Data Analysis and Visualization Practice</span>
-                <span>数据分析与可视化实践</span>
-                <span>1.5</span>
-                <span>94</span>
-              </div>
-              <div class="grade-row">
-                <span>Natural Language Processing</span>
-                <span>自然语言处理</span>
-                <span>2.0</span>
-                <span>98</span>
-              </div>
-              <div class="grade-row">
-                <span>Open Source Software Development Practice</span>
-                <span>开源软件导论</span>
-                <span>1.0</span>
-                <span>92</span>
-              </div>
-              <div class="grade-row">
-                <span>Distributed Systems</span>
-                <span>分布式系统</span>
-                <span>2.0</span>
-                <span>88.4</span>
-              </div>
-              <div class="grade-row">
-                <span>Compiler Principles and Techniques</span>
-                <span>编译原理与技术</span>
-                <span>2.5</span>
-                <span>83.5</span>
-              </div>
-              <div class="grade-row">
-                <span>Design Patterns</span>
-                <span>设计模式</span>
-                <span>1.5</span>
-                <span>99</span>
-              </div>
+            <div class="pub-summary-strip" aria-label="Publication summary">
+              <div class="sum-cell"><span class="sum-n">2</span><span class="sum-l">CCF-A Accepted</span></div>
+              <div class="sum-cell"><span class="sum-n">1</span><span class="sum-l">CCF-A Review</span></div>
+              <div class="sum-cell"><span class="sum-n">2</span><span class="sum-l">1st Author</span></div>
+              <div class="sum-cell"><span class="sum-n">1</span><span class="sum-l">3rd Accepted</span></div>
+            </div>
+
+            <div class="entry-stack">
+              <!-- [01] IEEE INFOCOM 2027 -->
+              <article class="entry-row is-selected" data-dossier="infocom" tabindex="0" role="button" aria-pressed="true">
+                <div class="entry-idx">
+                  <span class="idx-code">01</span>
+                  <span class="idx-key">1</span>
+                </div>
+                <div class="entry-body">
+                  <div class="entry-top">
+                    <div class="entry-venue-wrap">
+                      <h3 class="entry-venue">IEEE INFOCOM 2027</h3>
+                      <span class="entry-badge">CCF-A · 1ST · ACCEPTED</span>
+                    </div>
+                    <span class="entry-date">2025.04–2026.12</span>
+                  </div>
+                  <p class="entry-topic">
+                    非认证 DAG-BFT 分叉防御
+                    <span class="entry-topic-en">Uncertified DAG-BFT Branch-Attack Defense</span>
+                  </p>
+                  <p class="entry-desc">
+                    分布式系统与区块链共识安全。在存储与共识间增设签名资格层：以 LSA 在每源轮次仅保留单条直接资格路径，借普通提案在 GST 后 2 轮内暴露冲突并隔离恶意源；以 ERA 借 2f+1 签名视图 2 轮闭合恢复且无额外正常路径消息。
+                  </p>
+                  <div class="entry-foot">
+                    <span class="entry-role">1ST AUTHOR · MODELING · PROOFS · RUST/WAL · GCP 10/20N</span>
+                    <a class="entry-ext" href="https://dblp.org/db/conf/infocom" target="_blank" rel="noopener noreferrer">DBLP ↗</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- [02] USENIX NSDI 2027 -->
+              <article class="entry-row" data-dossier="nsdi" tabindex="0" role="button" aria-pressed="false">
+                <div class="entry-idx">
+                  <span class="idx-code">02</span>
+                  <span class="idx-key">2</span>
+                </div>
+                <div class="entry-body">
+                  <div class="entry-top">
+                    <div class="entry-venue-wrap">
+                      <h3 class="entry-venue">USENIX NSDI 2027</h3>
+                      <span class="entry-badge">CCF-A · 2ND · ACCEPTED</span>
+                    </div>
+                    <span class="entry-date">2025.04–2026.12</span>
+                  </div>
+                  <p class="entry-topic">
+                    高吞吐短轮次异步 DAG-BFT 共识
+                    <span class="entry-topic-en">Short-Round Asynchronous DAG-BFT</span>
+                  </p>
+                  <p class="entry-desc">
+                    高延迟广域网认证 DAG-BFT 延迟优化。将当前块 QC 嵌入同 proposer 下一轮区块（3→2 消息延迟）；以 latest-known references 校验嵌入式 QC 因果历史，结合四轮 wave、common coin 与同源双链 QC 锚点完成异步全序提交。
+                  </p>
+                  <div class="entry-foot">
+                    <span class="entry-role">2ND AUTHOR · RUST/NARWHAL · 5-REGION WAN · RTT SWEEP</span>
+                    <a class="entry-ext" href="https://dblp.org/db/conf/nsdi" target="_blank" rel="noopener noreferrer">DBLP ↗</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- [03] ACM CCS 2027 -->
+              <article class="entry-row" data-dossier="ccs" tabindex="0" role="button" aria-pressed="false">
+                <div class="entry-idx">
+                  <span class="idx-code">03</span>
+                  <span class="idx-key">3</span>
+                </div>
+                <div class="entry-body">
+                  <div class="entry-top">
+                    <div class="entry-venue-wrap">
+                      <h3 class="entry-venue">ACM CCS 2027</h3>
+                      <span class="entry-badge">CCF-A · 1ST · UNDER REVIEW</span>
+                    </div>
+                    <span class="entry-date">2026.10–PRESENT</span>
+                  </div>
+                  <p class="entry-topic">
+                    多智能体可审计隐私证据交换
+                    <span class="entry-topic-en">Auditable Delivery-Private Agent Exchange</span>
+                  </p>
+                  <p class="entry-desc">
+                    LLM 多智能体系统安全与隐私保护。先独立提交证据编号、发布端去重匿名按内容序下发单份原文；中继仅在全体审计员可公开验证接收方持有时省略发送，端侧先签逐项 Ed25519 回执再私密去重，并刻画多审计员最小派发下界。
+                  </p>
+                  <div class="entry-foot">
+                    <span class="entry-role">1ST AUTHOR · PRIVACY BOUNDS · PYTHON · 3×4 BENCHMARK</span>
+                    <a class="entry-ext" href="https://dblp.org/db/conf/ccs" target="_blank" rel="noopener noreferrer">DBLP ↗</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- [04] Social Science Digitalization -->
+              <article class="entry-row" data-dossier="social" tabindex="0" role="button" aria-pressed="false">
+                <div class="entry-idx">
+                  <span class="idx-code">04</span>
+                  <span class="idx-key">4</span>
+                </div>
+                <div class="entry-body">
+                  <div class="entry-top">
+                    <div class="entry-venue-wrap">
+                      <h3 class="entry-venue">Social Science Digitalization</h3>
+                      <span class="entry-badge">3RD · ACCEPTED</span>
+                    </div>
+                    <span class="entry-date">BEFORE TRANSFER</span>
+                  </div>
+                  <p class="entry-topic">
+                    天津市十百千千人学者调研 · 王苗团队
+                    <span class="entry-topic-en">GIS &amp; Policy Impact Analysis</span>
+                  </p>
+                  <p class="entry-desc">
+                    师从天津大学建筑学院风景园林系王苗团队，使用 GIS 与数据清洗分析方法研究“双减”政策背景下中小学周边开放空间活化潜力。（王苗，李嘉仪，周天昊，许涛*）
+                  </p>
+                  <div class="entry-foot">
+                    <span class="entry-role">GIS · DATA CLEANING · QUANTITATIVE ANALYSIS</span>
+                    <span class="entry-ext">ARCH. PAPER</span>
+                  </div>
+                </div>
+              </article>
             </div>
           </div>
         </section>
-      </section>
-    </main>
 
-    <footer class="footer">
-      <span>© 2026 周天昊</span>
-      <a href="#top">Back to top</a>
-    </footer>
-    <script src="nav.js"></script>
+        <!-- COLUMN 3: ENGINEERING, ACTIVE DOSSIER INSPECTOR, COURSEWORK LEDGER -->
+        <aside class="col" aria-label="Engineering projects, dossier inspector, and coursework">
+          <section class="block eng-block reveal" style="--d: 200ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">05</span>
+                <h2 class="sec-en">Engineering</h2>
+                <span class="sec-cn">工程</span>
+              </div>
+              <a class="block-tag" href="projects.html">ALL →</a>
+            </div>
+
+            <div class="eng-list">
+              <div class="eng-row" data-dossier="devin" tabindex="0" role="button" aria-pressed="false">
+                <span class="eng-idx">P1</span>
+                <div>
+                  <div class="eng-name">
+                    <span class="eng-title">devin-usage-monitor</span>
+                    <span class="eng-cn">Agent 观测系统</span>
+                  </div>
+                  <p class="eng-summary">只读 SQLite(WAL) 水位轮询（~0.3s）；macOS 应用与 VS Code/Cursor 扩展（worker 恢复）；140 模型计价。</p>
+                </div>
+                <div class="eng-meta">
+                  <span>2026.09–11</span>
+                  <div class="eng-links">
+                    <a href="https://github.com/TH-Chou/devin-usage-monitor" target="_blank" rel="noopener noreferrer">GH ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="eng-row" data-dossier="atlas" tabindex="0" role="button" aria-pressed="false">
+                <span class="eng-idx">P2</span>
+                <div>
+                  <div class="eng-name">
+                    <span class="eng-title">city-flow-atlas</span>
+                    <span class="eng-cn">时空流向图谱</span>
+                  </div>
+                  <p class="eng-summary">695 万条 Parquet → 657 万趟有效行程；TS + D3 + Web Worker 离主线程聚合、OD 矩阵联动与生产级自动校验。</p>
+                </div>
+                <div class="eng-meta">
+                  <span>2026.12</span>
+                  <div class="eng-links">
+                    <a href="https://github.com/TH-Chou/city-flow-atlas" target="_blank" rel="noopener noreferrer">GH ↗</a>
+                    <a href="https://th-chou.github.io/city-flow-atlas/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="eng-row" data-dossier="oj" tabindex="0" role="button" aria-pressed="false">
+                <span class="eng-idx">P3</span>
+                <div>
+                  <div class="eng-name">
+                    <span class="eng-title">code_online_judging</span>
+                    <span class="eng-cn">微服务与 OJ</span>
+                  </div>
+                  <p class="eng-summary">天大软件工程实践：复杂微服务架构与在线评测系统，参与需求、模块实现、接口联调与测试维护。</p>
+                </div>
+                <div class="eng-meta">
+                  <span>2025–26</span>
+                  <div class="eng-links">
+                    <a href="https://gitee.com/xenogene/code_online_judging_system" target="_blank" rel="noopener noreferrer">Gitee ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="block dossier-block reveal" style="--d: 260ms" aria-live="polite">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">06</span>
+                <h2 class="sec-en">Active Dossier</h2>
+                <span class="sec-cn">详情</span>
+              </div>
+              <span class="block-tag">KEYS 1–7</span>
+            </div>
+
+            <div class="dossier-card" id="dossier-card">
+              <div class="dossier-top">
+                <p class="dossier-kicker" id="dossier-kicker"></p>
+                <h3 class="dossier-title" id="dossier-title"></h3>
+                <p class="dossier-sub" id="dossier-sub"></p>
+              </div>
+              <div class="dossier-facts" id="dossier-facts"></div>
+              <p class="dossier-text" id="dossier-zh"></p>
+              <p class="dossier-text-en" id="dossier-en"></p>
+              <div class="dossier-foot">
+                <div class="dossier-tags" id="dossier-tags"></div>
+                <div class="dossier-actions" id="dossier-actions"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="block ledger-block reveal" style="--d: 320ms">
+            <div class="block-head">
+              <div class="block-title">
+                <span class="sec-num">07</span>
+                <h2 class="sec-en">Coursework &amp; Stack</h2>
+                <span class="sec-cn">核心成绩</span>
+              </div>
+              <span class="block-tag">TOP 12</span>
+            </div>
+            <div class="ledger-grid" aria-label="Core course scores">
+              <div class="ledger-row"><span class="ledger-c">计算机系统综合实践</span><span class="ledger-g">99</span></div>
+              <div class="ledger-row"><span class="ledger-c">设计模式</span><span class="ledger-g">99</span></div>
+              <div class="ledger-row"><span class="ledger-c">自然语言处理</span><span class="ledger-g">98</span></div>
+              <div class="ledger-row"><span class="ledger-c">大学物理 2B</span><span class="ledger-g">97</span></div>
+              <div class="ledger-row"><span class="ledger-c">算法设计与分析</span><span class="ledger-g">96</span></div>
+              <div class="ledger-row"><span class="ledger-c">面向对象程序设计</span><span class="ledger-g">96</span></div>
+              <div class="ledger-row"><span class="ledger-c">概率论与数理统计</span><span class="ledger-g">95</span></div>
+              <div class="ledger-row"><span class="ledger-c">数据结构</span><span class="ledger-g">94.8</span></div>
+              <div class="ledger-row"><span class="ledger-c">数据分析与可视化</span><span class="ledger-g">94</span></div>
+              <div class="ledger-row"><span class="ledger-c">形式化方法</span><span class="ledger-g">92</span></div>
+              <div class="ledger-row"><span class="ledger-c">操作系统原理</span><span class="ledger-g">92</span></div>
+              <div class="ledger-row"><span class="ledger-c">离散数学</span><span class="ledger-g">91</span></div>
+            </div>
+            <p class="stack-strip">
+              <strong>STACK:</strong> Rust · Python · TypeScript · Go · C++ · SQLite(WAL) · Web Worker · D3.js · Tokio · Linux · Git · LaTeX · GCP
+            </p>
+          </section>
+        </aside>
+      </main>
+
+      <!-- ==================== BOTTOM COLOPHON RAIL ==================== -->
+      <footer class="colophon">
+        <span><span class="status-dot" aria-hidden="true"></span><strong>© 2026 TIANHAO ZHOU</strong> · INTERNATIONAL TYPOGRAPHIC EDITION</span>
+        <span>HOVER OR PRESS 1–7 TO INSPECT ACTIVE DOSSIER</span>
+        <span>FIXED VIEWPORT · MONOCHROME · <a href="https://github.com/TH-Chou/TH-Chou" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></span>
+      </footer>
+    </div>
+
+    <script src="home.js"></script>
   </body>
 </html>
