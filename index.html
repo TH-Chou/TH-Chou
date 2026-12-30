@@ -38,25 +38,27 @@
 
       <!-- ==================== MAIN 3-COLUMN SWISS MATRIX ==================== -->
       <main class="matrix">
-        <!-- COLUMN 1: IDENTITY, COLOR PORTRAIT, EDUCATION, FOCUS, HONORS, CONTACT -->
+        <!-- COLUMN 1: IDENTITY, COLOR PORTRAIT, KPI STRIP, EDUCATION, FOCUS, HONORS -->
         <aside class="col" aria-label="Profile identity and credentials">
           <section class="block identity-block reveal" style="--d: 90ms">
-            <div class="hero-lockup">
-              <h1 class="hero-name-en">Tianhao<br />Zhou</h1>
-              <p class="hero-name-cn">周天昊</p>
-            </div>
-
-            <div class="portrait-metrics">
+            <div class="id-hero">
               <figure class="portrait-frame">
                 <img src="assets/profile.jpg" alt="周天昊 portrait" />
               </figure>
-              <div class="metric-ledger" aria-label="Academic metrics">
-                <div class="metric-row"><span class="metric-k">GPA</span><span class="metric-v">3.82 / 4.00</span></div>
-                <div class="metric-row"><span class="metric-k">AVG</span><span class="metric-v">90.0</span></div>
-                <div class="metric-row"><span class="metric-k">RANK</span><span class="metric-v">17 / 126</span></div>
-                <div class="metric-row"><span class="metric-k">TOP</span><span class="metric-v">13.49%</span></div>
-                <div class="metric-row"><span class="metric-k">CET-6/4</span><span class="metric-v">595 / 623</span></div>
+              <div class="id-meta">
+                <h1 class="hero-name-en">Tianhao<br />Zhou</h1>
+                <div class="id-cn-bar">
+                  <p class="hero-name-cn">周天昊</p>
+                  <a class="id-mail" href="mailto:zhoutianhao@tju.edu.cn">zhoutianhao@tju.edu.cn</a>
+                </div>
               </div>
+            </div>
+
+            <div class="stat-strip" aria-label="Academic metrics">
+              <div class="stat-cell"><span class="stat-v">3.82</span><span class="stat-k">GPA · 90.0</span></div>
+              <div class="stat-cell"><span class="stat-v">17/126</span><span class="stat-k">TOP 13.49%</span></div>
+              <div class="stat-cell"><span class="stat-v">173.5</span><span class="stat-k">CREDITS</span></div>
+              <div class="stat-cell"><span class="stat-v">595</span><span class="stat-k">CET-6 · 623</span></div>
             </div>
           </section>
 
@@ -67,18 +69,27 @@
                 <h2 class="sec-en">Education</h2>
                 <span class="sec-cn">教育</span>
               </div>
-              <span class="block-tag">173.5 CR</span>
             </div>
             <div class="edu-list">
               <div class="edu-item">
-                <span class="edu-school">Nanjing University · 南京大学</span>
-                <span class="edu-date">2027.09–30.06</span>
-                <span class="edu-detail">Incoming Graduate Student · 南京</span>
+                <div class="edu-term">
+                  <span>2027.09</span>
+                  <span>—30.06</span>
+                </div>
+                <div class="edu-main">
+                  <span class="edu-school">南京大学 · Nanjing Univ.</span>
+                  <span class="edu-detail">Incoming Graduate · 南京</span>
+                </div>
               </div>
               <div class="edu-item">
-                <span class="edu-school">Tianjin University · 天津大学</span>
-                <span class="edu-date">2022.08–27.06</span>
-                <span class="edu-detail">B.Eng. Software Eng. · 第 3 学期建筑转入，已完成补修</span>
+                <div class="edu-term">
+                  <span>2022.08</span>
+                  <span>—27.06</span>
+                </div>
+                <div class="edu-main">
+                  <span class="edu-school">天津大学 · Tianjin Univ.</span>
+                  <span class="edu-detail">软件工程本科 · 第 3 学期建筑转入，已完成补修</span>
+                </div>
               </div>
             </div>
           </section>
@@ -92,12 +103,11 @@
               </div>
             </div>
             <div class="focus-tags">
-              <span class="focus-cell is-primary"><span>Distributed Systems</span></span>
-              <span class="focus-cell"><span>Blockchain</span></span>
-              <span class="focus-cell"><span>Agent Systems</span></span>
-              <span class="focus-cell"><span>AI Infra QA</span></span>
+              <span class="focus-cell is-primary"><span class="fc-en">Distributed Systems</span><span class="fc-cn">分布式系统</span></span>
+              <span class="focus-cell"><span class="fc-en">Blockchain</span><span class="fc-cn">区块链</span></span>
+              <span class="focus-cell"><span class="fc-en">Agent Systems</span><span class="fc-cn">Agent 系统</span></span>
+              <span class="focus-cell"><span class="fc-en">AI Infra QA</span><span class="fc-cn">AI 基础设施质量保障</span></span>
             </div>
-            <p class="focus-cn">分布式系统，区块链，Agent 系统，AI 基础设施质量保障。数理基础扎实，科研与工程实践并重。</p>
           </section>
 
           <section class="block honors-block reveal" style="--d: 280ms">
@@ -107,33 +117,29 @@
                 <h2 class="sec-en">Honors</h2>
                 <span class="sec-cn">荣誉</span>
               </div>
-              <span class="block-tag">DESC</span>
+              <span class="block-tag">2023–2026</span>
             </div>
             <div class="honor-list">
               <div class="honor-row">
-                <span class="honor-yr">2026</span>
-                <span class="honor-txt"><strong>天津大学三好学生三等奖学金</strong></span>
+                <span class="honor-yr"><span>2026</span></span>
+                <div class="honor-txt"><strong>天津大学三好学生三等奖学金</strong></div>
               </div>
               <div class="honor-row">
-                <span class="honor-yr">2025</span>
-                <span class="honor-txt"><strong>本科生国家奖学金</strong> <span>National Scholarship</span></span>
+                <span class="honor-yr"><span>2025</span></span>
+                <div class="honor-txt"><strong>本科生国家奖学金</strong><span>National Scholarship</span></div>
               </div>
               <div class="honor-row">
-                <span class="honor-yr">23–24</span>
-                <span class="honor-txt"><strong>省级大创项目优秀结题</strong> <span>Top 20%</span></span>
+                <span class="honor-yr"><span>23–24</span></span>
+                <div class="honor-txt"><strong>省级大创项目优秀结题</strong><span>Top 20%</span></div>
               </div>
               <div class="honor-row">
-                <span class="honor-yr">2023</span>
-                <span class="honor-txt"><strong>三好学生二等奖学金</strong> <span>(3/129) · 优秀共青团员</span></span>
+                <span class="honor-yr"><span>2023</span></span>
+                <div class="honor-txt"><strong>三好学生二等奖学金</strong><span>(3/129) · 优秀共青团员</span></div>
               </div>
               <div class="honor-row">
-                <span class="honor-yr">SPORT</span>
-                <span class="honor-txt"><strong>国家二级运动员</strong> <span>马拉松 &amp; 半程马拉松</span></span>
+                <span class="honor-yr"><span>SPORT</span></span>
+                <div class="honor-txt"><strong>国家二级运动员</strong><span>马拉松 &amp; 半程马拉松</span></div>
               </div>
-            </div>
-            <div class="col-note">
-              <span class="col-note-copy"><strong>TRAJECTORY /</strong> 2022 建筑入学 → 2023 转入软件工程 → 2025 TankLab RA &amp; 国奖 → 2026 两篇 CCF-A 录用 + CCS 在投 → 2027 拟入读南京大学。</span>
-              <span class="col-note-mail"><span class="col-note-k">CONTACT</span><a href="mailto:zhoutianhao@tju.edu.cn">zhoutianhao@tju.edu.cn</a></span>
             </div>
           </section>
         </aside>
