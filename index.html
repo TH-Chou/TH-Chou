@@ -14,6 +14,15 @@
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script>
+      (() => {
+        try {
+          const p = new URLSearchParams(window.location.search).get("theme");
+          const saved = p === "dark" || p === "light" ? p : localStorage.getItem("th-theme");
+          if (saved === "dark") document.documentElement.dataset.theme = "dark";
+        } catch (_) {}
+      })();
+    </script>
     <link rel="stylesheet" href="home.css" />
   </head>
   <body data-page="home">
@@ -33,6 +42,22 @@
           <a class="nav-item" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer"><span>GitHub</span></a>
           <a class="nav-item" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer"><span>Gitee</span></a>
           <a class="nav-action" href="assets/resume.pdf" download><span>PDF ↓</span></a>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="切换深色模式"
+            aria-pressed="false"
+            title="切换深色 / 浅色模式"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M2.5 12h2.2M19.3 12h2.2M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56" />
+            </svg>
+          </button>
         </div>
       </header>
 
@@ -55,10 +80,12 @@
             </div>
 
             <div class="stat-strip" aria-label="Academic metrics">
-              <div class="stat-cell"><span class="stat-v">3.82</span><span class="stat-k">GPA · 90.0</span></div>
-              <div class="stat-cell"><span class="stat-v">17/126</span><span class="stat-k">TOP 13.49%</span></div>
+              <div class="stat-cell"><span class="stat-v">3.82 / 4.0</span><span class="stat-k">GPA</span></div>
+              <div class="stat-cell"><span class="stat-v">90.0</span><span class="stat-k">AVG SCORE</span></div>
+              <div class="stat-cell"><span class="stat-v">17 / 126</span><span class="stat-k">TOP 13.49%</span></div>
               <div class="stat-cell"><span class="stat-v">173.5</span><span class="stat-k">CREDITS</span></div>
-              <div class="stat-cell"><span class="stat-v">595</span><span class="stat-k">CET-6 · 623</span></div>
+              <div class="stat-cell"><span class="stat-v">595</span><span class="stat-k">CET-6</span></div>
+              <div class="stat-cell"><span class="stat-v">623</span><span class="stat-k">CET-4</span></div>
             </div>
           </section>
 
@@ -74,20 +101,20 @@
               <div class="edu-item">
                 <div class="edu-term">
                   <span>2027.09</span>
-                  <span>—30.06</span>
+                  <span>2030.06</span>
                 </div>
                 <div class="edu-main">
-                  <span class="edu-school">南京大学 · Nanjing Univ.</span>
-                  <span class="edu-detail">Incoming Graduate · 南京</span>
+                  <span class="edu-school">南京大学 · Nanjing University</span>
+                  <span class="edu-detail">拟入读研究生 · 南京</span>
                 </div>
               </div>
               <div class="edu-item">
                 <div class="edu-term">
                   <span>2022.08</span>
-                  <span>—27.06</span>
+                  <span>2027.06</span>
                 </div>
                 <div class="edu-main">
-                  <span class="edu-school">天津大学 · Tianjin Univ.</span>
+                  <span class="edu-school">天津大学 · Tianjin University</span>
                   <span class="edu-detail">软件工程本科 · 第 3 学期建筑转入，已完成补修</span>
                 </div>
               </div>
@@ -129,12 +156,12 @@
                 <div class="honor-txt"><strong>本科生国家奖学金</strong><span>National Scholarship</span></div>
               </div>
               <div class="honor-row">
-                <span class="honor-yr"><span>23–24</span></span>
+                <span class="honor-yr"><span>2023–24</span></span>
                 <div class="honor-txt"><strong>省级大创项目优秀结题</strong><span>Top 20%</span></div>
               </div>
               <div class="honor-row">
                 <span class="honor-yr"><span>2023</span></span>
-                <div class="honor-txt"><strong>三好学生二等奖学金</strong><span>(3/129) · 优秀共青团员</span></div>
+                <div class="honor-txt"><strong>三好学生二等奖学金</strong><span>3/129 · 优秀共青团员</span></div>
               </div>
               <div class="honor-row">
                 <span class="honor-yr"><span>SPORT</span></span>
@@ -249,7 +276,7 @@
                       <h3 class="entry-venue">Social Science Digitalization</h3>
                       <span class="entry-badge"><span>3RD · ACCEPTED</span></span>
                     </div>
-                    <span class="entry-date">BEFORE TRANSFER</span>
+                    <span class="entry-date">PRE-TRANSFER</span>
                   </div>
                   <p class="entry-topic">
                     天津市十百千千人学者调研 · 王苗团队
@@ -260,7 +287,7 @@
                   </p>
                   <div class="entry-foot">
                     <span class="entry-role">GIS · DATA CLEANING · QUANTITATIVE ANALYSIS</span>
-                    <span class="entry-ext">ARCH. PAPER</span>
+                    <span class="entry-meta-tag">TJU ARCH.</span>
                   </div>
                 </div>
               </article>
@@ -288,10 +315,10 @@
                     <span class="eng-title">devin-usage-monitor</span>
                     <span class="eng-cn">Agent 观测系统</span>
                   </div>
-                  <p class="eng-summary">只读 SQLite(WAL) 轮询（~0.3s）；macOS 与 VS Code 扩展（worker 恢复）；140 模型计价。</p>
+                  <p class="eng-summary">只读 SQLite (WAL) 轮询（~0.3s）；macOS/VS Code 扩展（worker 恢复）；~140 模型计价。</p>
                 </div>
                 <div class="eng-meta">
-                  <span>2026.09–11</span>
+                  <span>2026.09–2026.11</span>
                   <div class="eng-links">
                     <a href="https://github.com/TH-Chou/devin-usage-monitor" target="_blank" rel="noopener noreferrer">GH ↗</a>
                   </div>
@@ -320,13 +347,13 @@
                 <span class="eng-idx">07</span>
                 <div class="eng-text">
                   <div class="eng-name">
-                    <span class="eng-title">code_online_judging</span>
+                    <span class="eng-title">code_online_judging_system</span>
                     <span class="eng-cn">微服务与 OJ</span>
                   </div>
                   <p class="eng-summary">天大软件工程实践：微服务架构与在线评测系统，覆盖需求、实现、联调与测试。</p>
                 </div>
                 <div class="eng-meta">
-                  <span>2025–26</span>
+                  <span>2025–2026</span>
                   <div class="eng-links">
                     <a href="https://gitee.com/xenogene/code_online_judging_system" target="_blank" rel="noopener noreferrer">Gitee ↗</a>
                   </div>

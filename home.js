@@ -4,7 +4,7 @@
       kicker: "01 / RESEARCH · TJU TANKLAB RA · 2025.04–2026.12",
       title: "IEEE INFOCOM 2027",
       sub: "CCF-A · 第一作者已录用 · 非认证 DAG-BFT 分叉攻击防御",
-      facts: [["ROLE", "1st Author"], ["STATUS", "Accepted"], ["SCOPE", "DAG-BFT Sec."]],
+      facts: [["ROLE", "1st Author"], ["STATUS", "Accepted"], ["SCOPE", "DAG-BFT Security"]],
       zh: "针对 Mysticeti 等部分同步非认证 DAG-BFT 协议的同轮拜占庭分叉攻击，在存储与共识之间增设签名资格层：以 LSA 在每源轮次仅保留单条直接资格路径，借普通提案在 GST 后 2 轮内暴露冲突并隔离恶意源；以 ERA 借 2f+1 签名视图 2 轮闭合恢复且无额外正常路径消息。一作主导攻击建模、安全性/活性证明、Rust 原型（Tokio/Ed25519/WAL）、GCP 10/20 节点对比评测与论文撰写。",
       en: "Introduces a signed eligibility layer between storage and consensus: LSA retains one durable direct path per source-round and exposes conflicts within 2 post-GST rounds via ordinary proposals; ERA closes conflicts in 2 rounds via 2f+1 signed views with zero extra normal-path messages. First author across modeling, proofs, Rust prototype, GCP evaluation, and writing.",
       tags: ["RUST", "TOKIO", "ED25519", "WAL", "GCP 10/20N", "DAG-BFT"],
@@ -31,10 +31,10 @@
       links: [{ label: "DBLP ↗", href: "https://dblp.org/db/conf/ccs" }]
     },
     social: {
-      kicker: "04 / RESEARCH · WANG MIAO TEAM · BEFORE TRANSFER",
+      kicker: "04 / RESEARCH · WANG MIAO TEAM · PRE-TRANSFER",
       title: "Social Science Digitalization",
       sub: "第三作者已录用 · 天津市十百千千人学者调研（王苗团队）",
-      facts: [["ROLE", "3rd Author"], ["STATUS", "Accepted"], ["SCOPE", "GIS / Policy"]],
+      facts: [["ROLE", "3rd Author"], ["STATUS", "Accepted"], ["SCOPE", "GIS & Policy"]],
       zh: "师从天津大学建筑学院风景园林系王苗团队，运用 GIS 与数据清洗分析方法研究“双减”政策背景下中小学周边开放空间活化潜力。成果：Research on the Activate Potential of Open Spaces Around Primary and Secondary Schools Under the Background of the “Double Reduction” Policy.（王苗，李嘉仪，周天昊，许涛*）",
       en: "Quantitative GIS and data-cleaning analysis investigating open-space activation potential around primary and secondary schools under China's Double Reduction policy. Authors: WANG Miao, LI Jiayi, ZHOU Tianhao, XU Tao*.",
       tags: ["GIS", "DATA CLEANING", "QUANTITATIVE", "3RD AUTHOR"],
@@ -44,7 +44,7 @@
       kicker: "05 / ENGINEERING · OPEN SOURCE · 2026.09–2026.11",
       title: "devin-usage-monitor",
       sub: "AI Agent 本地观测与成本分析系统 · Native macOS & VS Code Ext",
-      facts: [["TYPE", "Open Source"], ["MODELS", "~140 Tiered"], ["TARGET", "macOS / VSIX"]],
+      facts: [["TYPE", "Open Source"], ["MODELS", "~140 Models"], ["TARGET", "macOS / VS Code"]],
       zh: "面向本地 AI Agent 的零服务端可观测与成本分析工具：只读挂载 SQLite（WAL）并以 row_id 水位增量轮询（约 0.3 s 全量聚合）与请求去重；交付 macOS 原生菜单栏/窗口应用（WKWebView/DMG）及跨平台 VS Code/Cursor 扩展（stdio JSON 通信与 worker 故障恢复），支持约 140 模型多级计价、TTFT/P50/P90 延迟、缓存命中率分析、预算告警与 7 语种界面。",
       en: "Zero-server observability suite reading local SQLite (WAL) via incremental row_id watermark polling (~0.3s full aggregation) with request deduplication. Ships a native macOS app (WKWebView/DMG) and a VS Code/Cursor VSIX extension over stdio JSON with worker recovery, ~140-model pricing, latency/cache analytics, budget alerts, and 7 locales.",
       tags: ["PYTHON", "TYPESCRIPT", "SQLITE WAL", "WKWEBVIEW", "VSIX"],
@@ -54,7 +54,7 @@
       kicker: "06 / ENGINEERING · VISUALIZATION · 2026.12",
       title: "city-flow-atlas",
       sub: "纽约大规模时空流向交互图谱 · 6.57M Trips / Web Worker",
-      facts: [["DATA", "6.57M Trips"], ["SPAN", "61d / 1,464h"], ["DEPLOY", "GitHub Pages"]],
+      facts: [["DATA", "6.57M Trips"], ["SPAN", "61 Days · 1,464h"], ["DEPLOY", "GitHub Pages"]],
       zh: "基于 695 万条 NYC TLC Parquet 数据构建清洗与聚合流水线（61 天 / 657 万趟有效行程）；以 Web Worker 离主线程执行跨时段/分区索引聚合与按需懒加载，实现绑定流向图、OD 矩阵、1,464 小时刷选联动与节假日对照分析，并编写生产级 Worker 自动化校验脚本（总量、多维筛选与双 gzip 校验）部署至 GitHub Pages。",
       en: "PyArrow/Pandas pipeline compressing 6.95M raw NYC TLC Parquet rows into 6.57M valid trips (61 days, 1,464 hours). Interactive TypeScript, D3.js, and Vite atlas driven by an off-main-thread Web Worker with lazy loading, bundled flows, linked OD matrix, holiday controls, and automated production verification.",
       tags: ["TYPESCRIPT", "D3.JS", "WEB WORKER", "VITE", "PYARROW"],
@@ -189,6 +189,36 @@
       renderDossier(ORDER[idx - 1]);
     }
   });
+
+  // Theme toggle (strict monochrome light / dark)
+  const themeBtn = document.getElementById("theme-toggle");
+  const syncThemeBtn = () => {
+    if (!themeBtn) return;
+    const isDark = document.documentElement.dataset.theme === "dark";
+    themeBtn.setAttribute("aria-pressed", String(isDark));
+    themeBtn.setAttribute("aria-label", isDark ? "切换浅色模式" : "切换深色模式");
+  };
+  syncThemeBtn();
+  if (themeBtn) {
+    let animTimer = null;
+    themeBtn.addEventListener("click", () => {
+      const nextDark = document.documentElement.dataset.theme !== "dark";
+      document.documentElement.classList.add("theme-animating");
+      if (nextDark) {
+        document.documentElement.dataset.theme = "dark";
+      } else {
+        delete document.documentElement.dataset.theme;
+      }
+      try {
+        localStorage.setItem("th-theme", nextDark ? "dark" : "light");
+      } catch (_) {}
+      syncThemeBtn();
+      if (animTimer) window.clearTimeout(animTimer);
+      animTimer = window.setTimeout(() => {
+        document.documentElement.classList.remove("theme-animating");
+      }, 360);
+    });
+  }
 
   renderDossier("infocom", true);
 })();

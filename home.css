@@ -15,7 +15,10 @@
   --subtle: #787878;
   --rule: #0a0a0a;
   --rule-soft: #d4d4d4;
+  --rule-faint: #e6e6e6;
   --inverse: #ffffff;
+  --inverse-2: #e4e4e4;
+  --inverse-muted: #c2c2c2;
 
   --font-all: "Instrument Serif", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
 
@@ -33,6 +36,40 @@
   --pad-x: clamp(10px, 0.95vw, 15px);
   --pad-y: clamp(6px, 0.85vh, 11px);
   --col1-rail: 54px;
+}
+
+/* Strict monochrome dark mode (zero chromatic hues; portrait keeps natural color) */
+:root[data-theme="dark"] {
+  --paper: #0a0a0a;
+  --surface: #141414;
+  --surface-2: #1f1f1f;
+  --ink: #f5f5f5;
+  --ink-2: #d6d6d6;
+  --muted: #9a9a9a;
+  --subtle: #787878;
+  --rule: #e5e5e5;
+  --rule-soft: #2e2e2e;
+  --rule-faint: #222222;
+  --inverse: #0a0a0a;
+  --inverse-2: #242424;
+  --inverse-muted: #525252;
+}
+
+/* Smooth nonlinear transition only during user-triggered theme toggles */
+html.theme-animating,
+html.theme-animating body,
+html.theme-animating .poster-frame,
+html.theme-animating .masthead,
+html.theme-animating .block,
+html.theme-animating .stat-strip,
+html.theme-animating .focus-cell,
+html.theme-animating .dossier-facts,
+html.theme-animating .dossier-block,
+html.theme-animating .theme-toggle {
+  transition:
+    background-color 320ms var(--ease-expo),
+    color 320ms var(--ease-expo),
+    border-color 320ms var(--ease-expo);
 }
 
 *,
@@ -214,6 +251,49 @@ figure {
   background: var(--paper);
   color: var(--ink);
   transform: translateY(-1px);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  flex-shrink: 0;
+  transition:
+    background-color 280ms var(--ease-dramatic),
+    color 280ms var(--ease-dramatic),
+    transform 300ms var(--ease-elastic);
+}
+
+.theme-toggle svg {
+  display: block;
+  transition: transform 360ms var(--ease-elastic), opacity 220ms var(--ease-expo);
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+.theme-toggle:hover {
+  background: var(--ink);
+  color: var(--inverse);
+  transform: translateY(-1px);
+}
+
+.theme-toggle:hover svg {
+  transform: rotate(-16deg) scale(1.06);
 }
 
 /* ==========================================================================
@@ -433,7 +513,7 @@ figure {
 
 .stat-strip {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border: 1px solid var(--ink);
   background: var(--surface);
 }
@@ -445,16 +525,20 @@ figure {
   justify-content: center;
   text-align: center;
   gap: 5px;
-  padding: clamp(6px, 0.85vh, 9px) 2px;
+  padding: clamp(6px, 0.8vh, 9px) 3px;
   min-width: 0;
 }
 
-.stat-cell + .stat-cell {
+.stat-cell:not(:nth-child(3n+1)) {
   border-left: 1px solid var(--rule-soft);
 }
 
+.stat-cell:nth-child(n+4) {
+  border-top: 1px solid var(--rule-soft);
+}
+
 .stat-v {
-  font-size: clamp(13.5px, 1.08vw, 16px);
+  font-size: clamp(12.8px, 1.02vw, 15px);
   font-weight: 400;
   color: var(--ink);
   line-height: 1;
@@ -803,7 +887,7 @@ figure {
 }
 
 .entry-row.is-selected .idx-code {
-  color: #c2c2c2;
+  color: var(--inverse-muted);
 }
 
 .entry-body {
@@ -880,7 +964,7 @@ figure {
 }
 
 .entry-row.is-selected .entry-date {
-  color: #cccccc;
+  color: var(--inverse-muted);
 }
 
 .entry-topic {
@@ -902,7 +986,7 @@ figure {
 }
 
 .entry-row.is-selected .entry-topic-en {
-  color: #d6d6d6;
+  color: var(--inverse-muted);
 }
 
 .entry-desc {
@@ -920,7 +1004,7 @@ figure {
 }
 
 .entry-row.is-selected .entry-desc {
-  color: #e4e4e4;
+  color: var(--inverse-2);
 }
 
 .entry-foot {
@@ -945,7 +1029,7 @@ figure {
 }
 
 .entry-row.is-selected .entry-role {
-  color: #c2c2c2;
+  color: var(--inverse-muted);
 }
 
 .entry-ext {
@@ -960,6 +1044,23 @@ figure {
   display: inline-block;
   transform: scaleY(var(--stretch-y));
   transform-origin: right center;
+}
+
+.entry-meta-tag {
+  font-size: clamp(8.8px, 0.67vw, 9.8px);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--subtle);
+  line-height: 1;
+  white-space: nowrap;
+  flex-shrink: 0;
+  display: inline-block;
+  transform: scaleY(var(--stretch-y));
+  transform-origin: right center;
+}
+
+.entry-row.is-selected .entry-meta-tag {
+  color: var(--inverse-muted);
 }
 
 /* ==========================================================================
@@ -1015,7 +1116,7 @@ figure {
 }
 
 .eng-row.is-selected .eng-idx {
-  color: #bdbdbd;
+  color: var(--inverse-muted);
 }
 
 .eng-text {
@@ -1051,7 +1152,7 @@ figure {
 }
 
 .eng-row.is-selected .eng-cn {
-  color: #d0d0d0;
+  color: var(--inverse-muted);
 }
 
 .eng-summary {
@@ -1068,7 +1169,7 @@ figure {
 }
 
 .eng-row.is-selected .eng-summary {
-  color: #e0e0e0;
+  color: var(--inverse-2);
 }
 
 .eng-meta {
@@ -1090,7 +1191,7 @@ figure {
 }
 
 .eng-row.is-selected .eng-meta {
-  color: #d0d0d0;
+  color: var(--inverse-muted);
 }
 
 .eng-links {
@@ -1181,7 +1282,7 @@ figure {
 }
 
 .df-cell {
-  padding: clamp(5px, 0.68vh, 7px) 6px;
+  padding: clamp(5px, 0.65vh, 7px) 6px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1198,10 +1299,11 @@ figure {
   font-size: 8.6px;
   color: var(--subtle);
   letter-spacing: 0.08em;
+  padding-left: 0.08em;
   text-transform: uppercase;
   line-height: 1;
   display: inline-block;
-  transform: scaleY(var(--stretch-y));
+  transform: translateY(0.08em) scaleY(var(--stretch-y));
   transform-origin: center center;
 }
 
@@ -1214,7 +1316,7 @@ figure {
   text-overflow: ellipsis;
   max-width: 100%;
   display: inline-block;
-  transform: scaleY(var(--stretch-y));
+  transform: translateY(0.08em) scaleY(var(--stretch-y));
   transform-origin: center center;
 }
 
@@ -1318,7 +1420,7 @@ figure {
   gap: 6px;
   font-size: clamp(8.4px, 0.64vw, 9.2px);
   padding: clamp(2.5px, 0.36vh, 3.8px) 0;
-  border-bottom: 1px solid #e6e6e6;
+  border-bottom: 1px solid var(--rule-faint);
 }
 
 .ledger-row:nth-last-child(-n+2) {
@@ -1433,17 +1535,17 @@ figure {
   }
 
   .stat-cell {
-    padding: 5px 2px;
-    gap: 4px;
+    padding: 4px 2px;
+    gap: 3px;
   }
 
   .focus-cell {
-    padding: 6px 3px;
+    padding: 5px 3px;
     gap: 4px;
   }
 
   .honor-row {
-    padding: 3px 0;
+    padding: 2.5px 0;
   }
 
   .entry-body {
@@ -1485,11 +1587,7 @@ figure {
   }
 
   .ledger-row {
-    padding: 2px 0;
-  }
-
-  .ledger-row:nth-child(n+11) {
-    display: none;
+    padding: 1.5px 0;
   }
 }
 
