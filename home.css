@@ -356,33 +356,14 @@ figure {
   transform: scaleY(var(--stretch-y-hover));
 }
 
-.hero-name-cn-wrap {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  justify-content: center;
-  gap: 8px;
-  text-align: right;
-  flex-shrink: 0;
-}
-
 .hero-name-cn {
   font-size: clamp(16px, 1.32vw, 19.5px);
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.14em;
   color: var(--ink);
-  display: inline-block;
-  transform: scaleY(var(--stretch-y));
-  transform-origin: right center;
-}
-
-.hero-role-sub {
-  font-size: clamp(9.5px, 0.74vw, 10.6px);
-  color: var(--muted);
-  line-height: 1;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  text-align: right;
+  flex-shrink: 0;
   display: inline-block;
   transform: scaleY(var(--stretch-y));
   transform-origin: right center;
