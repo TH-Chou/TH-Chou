@@ -41,7 +41,7 @@
       links: []
     },
     devin: {
-      kicker: "P1 / ENGINEERING · OPEN SOURCE · 2026.09–2026.11",
+      kicker: "05 / ENGINEERING · OPEN SOURCE · 2026.09–2026.11",
       title: "devin-usage-monitor",
       sub: "AI Agent 本地观测与成本分析系统 · Native macOS & VS Code Ext",
       facts: [["TYPE", "Open Source"], ["MODELS", "~140 Tiered"], ["TARGET", "macOS / VSIX"]],
@@ -51,7 +51,7 @@
       links: [{ label: "GITHUB ↗", href: "https://github.com/TH-Chou/devin-usage-monitor" }]
     },
     atlas: {
-      kicker: "P2 / ENGINEERING · VISUALIZATION · 2026.12",
+      kicker: "06 / ENGINEERING · VISUALIZATION · 2026.12",
       title: "city-flow-atlas",
       sub: "纽约大规模时空流向交互图谱 · 6.57M Trips / Web Worker",
       facts: [["DATA", "6.57M Trips"], ["SPAN", "61d / 1,464h"], ["DEPLOY", "GitHub Pages"]],
@@ -64,7 +64,7 @@
       ]
     },
     oj: {
-      kicker: "P3 / ENGINEERING · TJU PRACTICE · 2025–2026",
+      kicker: "07 / ENGINEERING · TJU PRACTICE · 2025–2026",
       title: "code_online_judging_system",
       sub: "复杂微服务系统与在线评测系统 · Software Engineering Practice",
       facts: [["TYPE", "SE Practice"], ["ARCH", "Microservices"], ["HOST", "Gitee"]],
