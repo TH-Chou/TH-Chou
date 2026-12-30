@@ -717,49 +717,6 @@ figure {
   padding-bottom: clamp(6px, 0.8vh, 10px);
 }
 
-.pub-summary-strip {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border: 1px solid var(--ink);
-  margin-bottom: clamp(6px, 0.85vh, 10px);
-  flex-shrink: 0;
-  background: var(--surface);
-}
-
-.sum-cell {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  gap: 6px;
-  padding: clamp(6px, 0.75vh, 9px) 4px;
-}
-
-.sum-cell + .sum-cell {
-  border-left: 1px solid var(--rule-soft);
-}
-
-.sum-n {
-  font-size: clamp(17.5px, 1.42vw, 21px);
-  line-height: 1;
-  display: inline-block;
-  transform: translateY(0.05em) scaleY(var(--stretch-y));
-  transform-origin: center center;
-}
-
-.sum-l {
-  font-size: clamp(8.8px, 0.68vw, 10px);
-  color: var(--muted);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  line-height: 1;
-  padding-left: 0.06em;
-  white-space: nowrap;
-  display: inline-block;
-  transform: scaleY(var(--stretch-y));
-  transform-origin: center center;
-}
-
 .entry-stack {
   display: grid;
   grid-template-rows: 1.14fr 1.14fr 1.14fr 0.74fr;
