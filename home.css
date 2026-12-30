@@ -603,15 +603,6 @@ figure {
   transform-origin: center center;
 }
 
-.focus-cell.is-primary {
-  background: var(--ink);
-  color: var(--inverse);
-}
-
-.focus-cell.is-primary .fc-cn {
-  color: #cfcfcf;
-}
-
 .chip {
   display: inline-flex;
   align-items: center;
