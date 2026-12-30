@@ -29,9 +29,9 @@
         </nav>
 
         <div class="masthead-actions" aria-label="External links">
-          <a class="nav-action" href="mailto:zhoutianhao@tju.edu.cn"><span>Email</span></a>
-          <a class="nav-action" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer"><span>GitHub</span></a>
-          <a class="nav-action" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer"><span>Gitee</span></a>
+          <a class="nav-item" href="mailto:zhoutianhao@tju.edu.cn"><span>Email</span></a>
+          <a class="nav-item" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer"><span>GitHub</span></a>
+          <a class="nav-item" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer"><span>Gitee</span></a>
           <a class="nav-action" href="assets/resume.pdf" download><span>PDF ↓</span></a>
         </div>
       </header>
@@ -95,10 +95,10 @@
               </div>
             </div>
             <div class="focus-tags">
-              <span class="chip chip-solid"><span>Distributed Systems</span></span>
-              <span class="chip"><span>Blockchain</span></span>
-              <span class="chip"><span>Agent Systems</span></span>
-              <span class="chip chip-soft"><span>AI Infra QA</span></span>
+              <span class="focus-cell is-primary"><span>Distributed Systems</span></span>
+              <span class="focus-cell"><span>Blockchain</span></span>
+              <span class="focus-cell"><span>Agent Systems</span></span>
+              <span class="focus-cell"><span>AI Infra QA</span></span>
             </div>
             <p class="focus-cn">分布式系统，区块链，Agent 系统，AI 基础设施质量保障。数理基础扎实，科研与工程实践并重。</p>
           </section>
@@ -135,24 +135,8 @@
               </div>
             </div>
             <div class="col-note">
-              <strong>TRAJECTORY /</strong> 2022 建筑入学 → 2023 转入软件工程 → 2025 TankLab RA &amp; 国奖 → 2026 两篇 CCF-A 录用 + CCS 在投 → 2027 拟入读南京大学。
-            </div>
-          </section>
-
-          <section class="block contact-block reveal" style="--d: 340ms">
-            <div class="contact-grid">
-              <a class="contact-link" href="mailto:zhoutianhao@tju.edu.cn">
-                <span class="ck">Email</span>
-                <span class="cv">tju.edu.cn</span>
-              </a>
-              <a class="contact-link" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer">
-                <span class="ck">GitHub</span>
-                <span class="cv">@TH-Chou</span>
-              </a>
-              <a class="contact-link" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer">
-                <span class="ck">Gitee</span>
-                <span class="cv">@xenogene</span>
-              </a>
+              <span><strong>TRAJECTORY /</strong> 2022 建筑入学 → 2023 转入软件工程 → 2025 TankLab RA &amp; 国奖 → 2026 两篇 CCF-A 录用 + CCS 在投 → 2027 拟入读南京大学。</span>
+              <span class="col-note-mail"><span>CONTACT</span><a href="mailto:zhoutianhao@tju.edu.cn">zhoutianhao@tju.edu.cn</a></span>
             </div>
           </section>
         </aside>
@@ -181,7 +165,6 @@
               <article class="entry-row is-selected" data-dossier="infocom" tabindex="0" role="button" aria-pressed="true">
                 <div class="entry-idx">
                   <span class="idx-code">01</span>
-                  <span class="idx-key">1</span>
                 </div>
                 <div class="entry-body">
                   <div class="entry-top">
@@ -209,7 +192,6 @@
               <article class="entry-row" data-dossier="nsdi" tabindex="0" role="button" aria-pressed="false">
                 <div class="entry-idx">
                   <span class="idx-code">02</span>
-                  <span class="idx-key">2</span>
                 </div>
                 <div class="entry-body">
                   <div class="entry-top">
@@ -237,7 +219,6 @@
               <article class="entry-row" data-dossier="ccs" tabindex="0" role="button" aria-pressed="false">
                 <div class="entry-idx">
                   <span class="idx-code">03</span>
-                  <span class="idx-key">3</span>
                 </div>
                 <div class="entry-body">
                   <div class="entry-top">
@@ -265,7 +246,6 @@
               <article class="entry-row" data-dossier="social" tabindex="0" role="button" aria-pressed="false">
                 <div class="entry-idx">
                   <span class="idx-code">04</span>
-                  <span class="idx-key">4</span>
                 </div>
                 <div class="entry-body">
                   <div class="entry-top">
@@ -312,7 +292,7 @@
                     <span class="eng-title">devin-usage-monitor</span>
                     <span class="eng-cn">Agent 观测系统</span>
                   </div>
-                  <p class="eng-summary">只读 SQLite(WAL) 水位轮询（~0.3s）；macOS 应用与 VS Code/Cursor 扩展（worker 恢复）；140 模型计价。</p>
+                  <p class="eng-summary">只读 SQLite(WAL) 轮询（~0.3s）；macOS 与 VS Code 扩展（worker 恢复）；140 模型计价。</p>
                 </div>
                 <div class="eng-meta">
                   <span>2026.09–11</span>
@@ -347,7 +327,7 @@
                     <span class="eng-title">code_online_judging</span>
                     <span class="eng-cn">微服务与 OJ</span>
                   </div>
-                  <p class="eng-summary">天大软件工程实践：复杂微服务架构与在线评测系统，参与需求、模块实现、接口联调与测试维护。</p>
+                  <p class="eng-summary">天大软件工程实践：微服务架构与在线评测系统，覆盖需求、实现、联调与测试。</p>
                 </div>
                 <div class="eng-meta">
                   <span>2025–26</span>
@@ -366,7 +346,7 @@
                 <h2 class="sec-en">Active Dossier</h2>
                 <span class="sec-cn">详情</span>
               </div>
-              <span class="block-tag">KEYS 1–7</span>
+              <span class="block-tag" id="dossier-counter">01 / 07</span>
             </div>
 
             <div class="dossier-card" id="dossier-card">

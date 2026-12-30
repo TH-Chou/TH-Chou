@@ -86,6 +86,7 @@
   const elEn = document.getElementById("dossier-en");
   const elTags = document.getElementById("dossier-tags");
   const elActions = document.getElementById("dossier-actions");
+  const elCounter = document.getElementById("dossier-counter");
 
   let activeId = "infocom";
   let swapTimer = null;
@@ -102,6 +103,10 @@
     });
 
     const apply = () => {
+      const idx = ORDER.indexOf(id);
+      if (elCounter && idx >= 0) {
+        elCounter.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(ORDER.length).padStart(2, "0")}`;
+      }
       elKicker.textContent = data.kicker;
       elTitle.textContent = data.title;
       elSub.textContent = data.sub;
