@@ -86,7 +86,6 @@
   const elEn = document.getElementById("dossier-en");
   const elTags = document.getElementById("dossier-tags");
   const elActions = document.getElementById("dossier-actions");
-  const clockEl = document.getElementById("live-clock");
 
   let activeId = "infocom";
   let swapTimer = null;
@@ -128,7 +127,9 @@
       data.tags.forEach((tag) => {
         const span = document.createElement("span");
         span.className = "chip chip-soft";
-        span.textContent = tag;
+        const inner = document.createElement("span");
+        inner.textContent = tag;
+        span.appendChild(inner);
         elTags.appendChild(span);
       });
 
@@ -139,7 +140,9 @@
         a.href = lnk.href;
         a.target = "_blank";
         a.rel = "noopener noreferrer";
-        a.textContent = lnk.label;
+        const inner = document.createElement("span");
+        inner.textContent = lnk.label;
+        a.appendChild(inner);
         elActions.appendChild(a);
       });
     };
@@ -182,23 +185,5 @@
     }
   });
 
-  function updateClock() {
-    if (!clockEl) return;
-    try {
-      const fmt = new Intl.DateTimeFormat("en-GB", {
-        timeZone: "Asia/Shanghai",
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit",
-        hour12: false
-      });
-      clockEl.textContent = `${fmt.format(new Date())} CST`;
-    } catch {
-      clockEl.textContent = "UTC+8";
-    }
-  }
-
   renderDossier("infocom", true);
-  updateClock();
-  window.setInterval(updateClock, 1000);
 })();

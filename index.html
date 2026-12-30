@@ -11,41 +11,29 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Google+Sans+Code:wght@400;500&family=Google+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Serif+SC:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="home.css" />
   </head>
   <body data-page="home">
     <div class="poster-frame" role="document">
-      <!-- ==================== TOP MASTHEAD RAIL ==================== -->
+      <!-- ==================== TOP NAVIGATION BAR ==================== -->
       <header class="masthead">
-        <div class="masthead-brand">
-          <a class="brand-stamp" href="index.html" aria-label="Home"><span>TH/</span></a>
-          <div class="brand-meta">
-            <span class="serif-tall-sm">TIANHAO ZHOU</span>
-            <span class="mono">CV INDEX · ED.2026</span>
-          </div>
-        </div>
-
-        <div class="masthead-coords" aria-hidden="true">
-          <span>39.11°N TIANJIN</span>
-          <span class="coord-sep"></span>
-          <span>32.06°N NANJING</span>
-          <span class="coord-sep"></span>
-          <span class="live-clock" id="live-clock">--:--:-- CST</span>
-        </div>
-
         <nav class="masthead-nav" aria-label="Primary navigation">
-          <a class="nav-item is-active" href="index.html" aria-current="page">Resume</a>
-          <a class="nav-item" href="projects.html">Projects</a>
-          <a class="nav-item" href="writing.html">Blog</a>
-          <a class="nav-item" href="travel.html">Travel</a>
-          <a class="nav-item" href="timeline.html">Timeline</a>
-          <span class="nav-divider" aria-hidden="true"></span>
-          <a class="nav-action" href="mailto:zhoutianhao@tju.edu.cn">Email</a>
-          <a class="nav-action" href="assets/resume.pdf" download>PDF ↓</a>
+          <a class="nav-item is-active" href="index.html" aria-current="page"><span>Resume</span></a>
+          <a class="nav-item" href="projects.html"><span>Projects</span></a>
+          <a class="nav-item" href="writing.html"><span>Blog</span></a>
+          <a class="nav-item" href="travel.html"><span>Travel</span></a>
+          <a class="nav-item" href="timeline.html"><span>Timeline</span></a>
         </nav>
+
+        <div class="masthead-actions" aria-label="External links">
+          <a class="nav-action" href="mailto:zhoutianhao@tju.edu.cn"><span>Email</span></a>
+          <a class="nav-action" href="https://github.com/TH-Chou" target="_blank" rel="noopener noreferrer"><span>GitHub</span></a>
+          <a class="nav-action" href="https://gitee.com/xenogene" target="_blank" rel="noopener noreferrer"><span>Gitee</span></a>
+          <a class="nav-action" href="assets/resume.pdf" download><span>PDF ↓</span></a>
+        </div>
       </header>
 
       <!-- ==================== MAIN 3-COLUMN SWISS MATRIX ==================== -->
@@ -107,10 +95,10 @@
               </div>
             </div>
             <div class="focus-tags">
-              <span class="chip chip-solid">Distributed Systems</span>
-              <span class="chip">Blockchain</span>
-              <span class="chip">Agent Systems</span>
-              <span class="chip chip-soft">AI Infra QA</span>
+              <span class="chip chip-solid"><span>Distributed Systems</span></span>
+              <span class="chip"><span>Blockchain</span></span>
+              <span class="chip"><span>Agent Systems</span></span>
+              <span class="chip chip-soft"><span>AI Infra QA</span></span>
             </div>
             <p class="focus-cn">分布式系统，区块链，Agent 系统，AI 基础设施质量保障。数理基础扎实，科研与工程实践并重。</p>
           </section>
@@ -264,7 +252,7 @@
                     <span class="entry-topic-en">Auditable Delivery-Private Agent Exchange</span>
                   </p>
                   <p class="entry-desc">
-                    LLM 多智能体系统安全与隐私保护。先独立提交证据编号、发布端去重匿名按内容序下发单份原文；中继仅在全体审计员可公开验证接收方持有时省略发送，端侧先签逐项 Ed25519 回执再私密去重，并刻画多审计员最小派发下界。
+                    LLM 多智能体系统安全与隐私保护。先提交证据编号、发布端去重匿名按内容序下发单份原文；中继仅在审计员可公开验证接收方持有时省略，端侧先签 Ed25519 回执再私密去重，并刻画最小派发下界。
                   </p>
                   <div class="entry-foot">
                     <span class="entry-role">1ST AUTHOR · PRIVACY BOUNDS · PYTHON · 3×4 BENCHMARK</span>
@@ -429,9 +417,9 @@
 
       <!-- ==================== BOTTOM COLOPHON RAIL ==================== -->
       <footer class="colophon">
-        <span><span class="status-dot" aria-hidden="true"></span><strong>© 2026 TIANHAO ZHOU</strong> · INTERNATIONAL TYPOGRAPHIC EDITION</span>
-        <span>HOVER OR PRESS 1–7 TO INSPECT ACTIVE DOSSIER</span>
-        <span>FIXED VIEWPORT · MONOCHROME · <a href="https://github.com/TH-Chou/TH-Chou" target="_blank" rel="noopener noreferrer">SOURCE ↗</a></span>
+        <span>© 2026 周天昊</span>
+        <span>Hover or press 1–7 to inspect</span>
+        <span><a href="https://github.com/TH-Chou/TH-Chou" target="_blank" rel="noopener noreferrer">Source ↗</a></span>
       </footer>
     </div>
 
