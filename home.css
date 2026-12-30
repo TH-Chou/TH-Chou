@@ -84,7 +84,7 @@ figure {
 .poster-frame {
   position: relative;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) auto;
+  grid-template-rows: auto minmax(0, 1fr);
   width: 100%;
   height: 100%;
   border: 1px solid var(--rule);
@@ -1313,37 +1313,6 @@ figure {
 }
 
 /* ==========================================================================
-   BOTTOM COLOPHON RAIL (MINIMAL)
-   ========================================================================== */
-.colophon {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  height: clamp(22px, 2.8vh, 26px);
-  padding: 0 var(--pad-x);
-  border-top: 1px solid var(--rule);
-  background: var(--paper);
-  font-size: clamp(9.2px, 0.72vw, 10.4px);
-  color: var(--muted);
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  overflow: hidden;
-}
-
-.colophon > span {
-  display: inline-block;
-  transform: scaleY(1.16);
-  transform-origin: center;
-}
-
-.colophon a {
-  border-bottom: 1px solid currentColor;
-  color: var(--ink);
-}
-
-/* ==========================================================================
    NONLINEAR KEYFRAMES
    ========================================================================== */
 @keyframes frame-in {
@@ -1391,10 +1360,6 @@ figure {
 
   .masthead {
     height: 32px;
-  }
-
-  .colophon {
-    height: 21px;
   }
 
   .hero-name-en {
